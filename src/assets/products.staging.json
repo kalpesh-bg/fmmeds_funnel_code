@@ -1,0 +1,165 @@
+{
+  "tirzepatide": {
+    "name": "Tirzepatide",
+    "plans": {
+      "12-month": {
+        "shippingInterval": "3 Month supply every 90 Days.",
+        "totalSavings": "$1,080",
+        "monthPeriod": 12,
+        "price": 1740.00,
+        "phases": [
+          {
+            "items": [
+              {
+                "price": "price_1Su8vjPJZ4it8r6dx2QQigsn",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "planId": "698ca3a6aa8967100152d03d",
+        "product_id":61,
+        "sku": "Tirzinj-CR1-12M"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "totalSavings": "$360",
+        "monthPeriod": 6,
+        "price": 1050.00,
+        "phases": [
+          {
+            "items": [
+              {
+                "price": "price_1Su8vYPJZ4it8r6dBgp4eYBr",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "planId": "698ca3a6aa8967100152d03c",
+        "product_id":59,
+        "sku": "Tirzinj-CR1-6M"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "totalSavings": "$120",
+        "monthPeriod": 3,
+        "price": 585.00,
+        "phases": [
+          {
+            "items": [
+              {
+                "price": "price_1Su8uUPJZ4it8r6dGiKmXf3V",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "planId": "698ca3a6aa8967100152d03b",
+        "product_id":57,
+        "sku": "Tirzinj-CR1-3M"
+      },
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly",
+        "firstMonthDiscount": 0,
+        "monthPeriod": 1,
+        "price": 265.00,
+        "phases": [
+          {
+            "items": [
+              {
+                "price": "price_1TEaibPJZ4it8r6d7zZcvPU9",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "planId": "698ca3a6aa8967100152d03a",
+        "product_id":55,
+        "sku": "Tirzinj-CR1-1M"
+      }
+    }
+  },
+  "semaglutide": {
+    "name": "Semaglutide",
+    "plans": {
+      "12-month": {
+        "shippingInterval": "3 Month supply every 90 Days.",
+        "totalSavings": "$1,680",
+        "monthPeriod": 12,
+        "price":1140.00,
+        "phases": [
+          {
+            "items": [
+              {
+                "price": "price_1Su8u8PJZ4it8r6dHLNa0tZy",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "planId": "698ca3a6aa8967100152d041",
+        "product_id":60,
+        "sku": "Semaginj-CR1-12M"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "totalSavings": "$696",
+        "monthPeriod": 6,
+        "price": 714.00,
+        "phases": [
+          {
+            "items": [
+              {
+                "price": "price_1Su8txPJZ4it8r6dxy5KobbH",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "planId": "698ca3a6aa8967100152d040",
+        "product_id":58,
+        "sku": "Semaginj-CR1-6M"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "totalSavings": "$318",
+        "monthPeriod": 3,
+        "price":387.00,
+        "phases": [
+          {
+            "items": [
+              {
+                "price": "price_1Su8tkPJZ4it8r6d9Sqg4EPm",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "planId": "698ca3a6aa8967100152d03f",
+        "product_id":56,
+        "sku": "Semaginj-CR1-3M"
+      },
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "firstMonthDiscount": 0,
+        "monthPeriod": 1,
+        "price": 225.00,
+        "phases": [
+          {
+            "items": [
+              {
+                "price": "price_1TEaiqPJZ4it8r6dDUF5dLl5",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "planId": "698ca3a6aa8967100152d03e",
+        "product_id":54,
+        "sku": "Semaginj-CR1-1M"
+      }
+    }
+  }
+}
